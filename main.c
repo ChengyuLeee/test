@@ -7,8 +7,9 @@ void app_main(void)
     while (1)
     {
         ESP_LOGI("main", "Hello world!");
-        ESP_LOGE("main", "Hello world!");
         
+        ESP_LOGE("main", "Hello world!");
+
         printf("Hello world!\r\n");
 
         vTaskDelay(500);
