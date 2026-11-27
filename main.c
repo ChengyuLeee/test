@@ -9,10 +9,11 @@ void app_main(void)
         ESP_LOGI("main", "Hello world!");
         ESP_LOGE("main", "Hello world!");
         printf("Hello world!\r\n");
+        
         vTaskDelay(500);
 
 
-        
+
     }
 
 }
