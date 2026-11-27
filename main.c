@@ -10,6 +10,9 @@ void app_main(void)
         ESP_LOGE("main", "Hello world!");
         printf("Hello world!\r\n");
         vTaskDelay(500);
+
+
+        
     }
 
 }
